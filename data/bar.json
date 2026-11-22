@@ -1095,6 +1095,42 @@
           "hidden": false
         },
         {
+          "id": "b5d9627e1e46",
+          "name": {
+            "ru": "Лидское портер",
+            "en": "Porter beer",
+            "ka": "Porter beer",
+            "tr": "Porter beer",
+            "auto": ""
+          },
+          "desc": null,
+          "price": 12,
+          "priceFrom": false,
+          "amount": null,
+          "unit": "",
+          "variants": [],
+          "photo": "",
+          "hidden": false
+        },
+        {
+          "id": "15647dab63a7",
+          "name": {
+            "ru": "Лидское Бархатное темное",
+            "en": "Dark beer",
+            "ka": "Dark beer",
+            "tr": "Dark beer",
+            "auto": ""
+          },
+          "desc": null,
+          "price": 12,
+          "priceFrom": false,
+          "amount": null,
+          "unit": "",
+          "variants": [],
+          "photo": "",
+          "hidden": false
+        },
+        {
           "id": "beer-alcoholic-kvass",
           "name": {
             "ru": "Квас алкогольный",
@@ -1147,42 +1183,6 @@
           },
           "desc": null,
           "price": 9,
-          "priceFrom": false,
-          "amount": null,
-          "unit": "",
-          "variants": [],
-          "photo": "",
-          "hidden": false
-        },
-        {
-          "id": "b5d9627e1e46",
-          "name": {
-            "ru": "Лидское портер",
-            "en": "Porter beer",
-            "ka": "Porter beer",
-            "tr": "Porter beer",
-            "auto": ""
-          },
-          "desc": null,
-          "price": 12,
-          "priceFrom": false,
-          "amount": null,
-          "unit": "",
-          "variants": [],
-          "photo": "",
-          "hidden": false
-        },
-        {
-          "id": "15647dab63a7",
-          "name": {
-            "ru": "Лидское Бархатное темное",
-            "en": "Dark beer",
-            "ka": "Dark beer",
-            "tr": "Dark beer",
-            "auto": ""
-          },
-          "desc": null,
-          "price": 12,
           "priceFrom": false,
           "amount": null,
           "unit": "",

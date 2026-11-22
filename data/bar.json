@@ -1344,22 +1344,16 @@
           "hidden": false
         },
         {
-          "id": "askaneli",
+          "id": "ab7dbe3a65b3",
           "name": {
-            "ru": "Askaneli",
-            "en": "Askaneli",
-            "ka": "ასკანელი",
-            "tr": "Askaneli",
+            "ru": "Чача",
+            "en": "Chacha",
+            "ka": "ჭაჭა",
+            "tr": "Chacha",
             "auto": ""
           },
-          "desc": {
-            "ru": "",
-            "en": "",
-            "ka": "",
-            "tr": "",
-            "auto": ""
-          },
-          "price": 10,
+          "desc": null,
+          "price": 12,
           "priceFrom": false,
           "amount": 50,
           "unit": "ml",
@@ -1384,6 +1378,30 @@
             "auto": ""
           },
           "price": 12,
+          "priceFrom": false,
+          "amount": 50,
+          "unit": "ml",
+          "variants": [],
+          "photo": "",
+          "hidden": false
+        },
+        {
+          "id": "askaneli",
+          "name": {
+            "ru": "Askaneli",
+            "en": "Askaneli",
+            "ka": "ასკანელი",
+            "tr": "Askaneli",
+            "auto": ""
+          },
+          "desc": {
+            "ru": "",
+            "en": "",
+            "ka": "",
+            "tr": "",
+            "auto": ""
+          },
+          "price": 10,
           "priceFrom": false,
           "amount": 50,
           "unit": "ml",
@@ -1462,24 +1480,6 @@
           "variants": [],
           "photo": "",
           "hidden": false
-        },
-        {
-          "id": "ab7dbe3a65b3",
-          "name": {
-            "ru": "Чача",
-            "en": "Chacha",
-            "ka": "ჭაჭა",
-            "tr": "Chacha",
-            "auto": ""
-          },
-          "desc": null,
-          "price": 12,
-          "priceFrom": false,
-          "amount": 50,
-          "unit": "ml",
-          "variants": [],
-          "photo": "",
-          "hidden": false
         }
       ]
     },
@@ -1502,6 +1502,24 @@
       },
       "icon": "wine",
       "items": [
+        {
+          "id": "7a9ae640ef13",
+          "name": {
+            "ru": "Sparkling Wine - Brut",
+            "en": "Sparkling Wine - Brut",
+            "ka": "Sparkling Wine - Brut",
+            "tr": "Sparkling Wine - Brut",
+            "auto": ""
+          },
+          "desc": null,
+          "price": 50,
+          "priceFrom": false,
+          "amount": 0.7,
+          "unit": "ml",
+          "variants": [],
+          "photo": "",
+          "hidden": false
+        },
         {
           "id": "wine-kindzmarauli",
           "name": {
@@ -1596,7 +1614,7 @@
           "unit": "l",
           "variants": [],
           "photo": "",
-          "hidden": false
+          "hidden": true
         }
       ]
     },

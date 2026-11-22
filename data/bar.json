@@ -1462,6 +1462,24 @@
           "variants": [],
           "photo": "",
           "hidden": false
+        },
+        {
+          "id": "ab7dbe3a65b3",
+          "name": {
+            "ru": "Чача",
+            "en": "Chacha",
+            "ka": "ჭაჭა",
+            "tr": "Chacha",
+            "auto": ""
+          },
+          "desc": null,
+          "price": 12,
+          "priceFrom": false,
+          "amount": 50,
+          "unit": "ml",
+          "variants": [],
+          "photo": "",
+          "hidden": false
         }
       ]
     },

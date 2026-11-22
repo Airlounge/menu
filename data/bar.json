@@ -1171,6 +1171,24 @@
           "variants": [],
           "photo": "",
           "hidden": false
+        },
+        {
+          "id": "15647dab63a7",
+          "name": {
+            "ru": "Лидское Бархатное темное",
+            "en": "Dark beer",
+            "ka": "Dark beer",
+            "tr": "Dark beer",
+            "auto": ""
+          },
+          "desc": null,
+          "price": 12,
+          "priceFrom": false,
+          "amount": null,
+          "unit": "",
+          "variants": [],
+          "photo": "",
+          "hidden": false
         }
       ]
     },

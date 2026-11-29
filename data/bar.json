@@ -1476,6 +1476,42 @@
           "hidden": false
         },
         {
+          "id": "364542b4f335",
+          "name": {
+            "ru": "Martini Rosso",
+            "en": "Martini Rosso",
+            "ka": "Martini Rosso",
+            "tr": "Martini Rosso",
+            "auto": ""
+          },
+          "desc": null,
+          "price": 11,
+          "priceFrom": false,
+          "amount": 50,
+          "unit": "ml",
+          "variants": [],
+          "photo": "",
+          "hidden": false
+        },
+        {
+          "id": "dba18813cbf8",
+          "name": {
+            "ru": "Martini Extra Dry",
+            "en": "Martini Extra Dry",
+            "ka": "Martini Extra Dry",
+            "tr": "Martini Extra Dry",
+            "auto": ""
+          },
+          "desc": null,
+          "price": 11,
+          "priceFrom": false,
+          "amount": 50,
+          "unit": "ml",
+          "variants": [],
+          "photo": "",
+          "hidden": false
+        },
+        {
           "id": "nemiroff",
           "name": {
             "ru": "Nemiroff",

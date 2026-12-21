@@ -39,6 +39,60 @@
       "icon": "snack",
       "items": [
         {
+          "id": "5c1e3ff6a1c4",
+          "name": {
+            "ru": "Тарелка №1",
+            "en": "Plate №1",
+            "ka": "ფირფიტა №1",
+            "tr": "Tabak №1",
+            "auto": ""
+          },
+          "desc": {
+            "ru": "Джерки куриные, кабаносси, арахис, чипсы",
+            "en": "Chicken jerky, kabanossi, peanuts, chips",
+            "ka": "ქათმის jerky, kabanossi, არაქისი, ჩიპი",
+            "tr": "Tavuk jerkileri, kabanossi, yerfıstığı, cips",
+            "auto": ""
+          },
+          "tagline": null,
+          "price": 30,
+          "sale": null,
+          "group": null,
+          "priceFrom": false,
+          "amount": 200,
+          "unit": "g",
+          "variants": [],
+          "photo": "",
+          "hidden": false
+        },
+        {
+          "id": "0e0321bcfcc2",
+          "name": {
+            "ru": "Тарелка №1 с пивом",
+            "en": "Plate №1 with beer",
+            "ka": "ფირფიტა №1 ლუდით",
+            "tr": "Tabak №1 bira ile",
+            "auto": ""
+          },
+          "desc": {
+            "ru": "Джерки куриные, кабаносси, арахис, чипсы + Пиво",
+            "en": "Chicken jerky, kabanossi, peanuts, chips + Beer",
+            "ka": "ქათმის jerky, kabanossi, არაქისი, ჩიპი + ლუდი",
+            "tr": "Tavuk jerkileri, kabanossi, yerfıstığı, cips + bira",
+            "auto": ""
+          },
+          "tagline": null,
+          "price": 40,
+          "sale": null,
+          "group": null,
+          "priceFrom": false,
+          "amount": 200,
+          "unit": "g",
+          "variants": [],
+          "photo": "",
+          "hidden": false
+        },
+        {
           "id": "jerky",
           "name": {
             "ru": "Джерки",
@@ -172,33 +226,6 @@
           "variants": [],
           "photo": "",
           "hidden": true
-        },
-        {
-          "id": "5c1e3ff6a1c4",
-          "name": {
-            "ru": "Тарелка №1",
-            "en": "Plate №1",
-            "ka": "ფირფიტა №1",
-            "tr": "Tabak №1",
-            "auto": ""
-          },
-          "desc": {
-            "ru": "Джерки куриные, кабаносси, арахис, чипсы",
-            "en": "Chicken jerky, kabanossi, peanuts, chips",
-            "ka": "ქათმის jerky, kabanossi, არაქისი, ჩიპი",
-            "tr": "Tavuk jerkileri, kabanossi, yerfıstığı, cips",
-            "auto": ""
-          },
-          "tagline": null,
-          "price": 30,
-          "sale": null,
-          "group": null,
-          "priceFrom": false,
-          "amount": 200,
-          "unit": "g",
-          "variants": [],
-          "photo": "",
-          "hidden": false
         }
       ]
     }

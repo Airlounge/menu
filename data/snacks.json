@@ -1,6 +1,7 @@
 {
   "id": "snacks",
   "icon": "snack",
+  "saleBanner": null,
   "title": {
     "ru": "Снэки",
     "en": "Snacks",
@@ -34,6 +35,7 @@
         "tr": "",
         "auto": ""
       },
+      "isNew": false,
       "icon": "snack",
       "items": [
         {
@@ -52,7 +54,10 @@
             "tr": "tavuk, domuz",
             "auto": ""
           },
+          "tagline": null,
           "price": 15,
+          "sale": null,
+          "group": null,
           "priceFrom": false,
           "amount": 50,
           "unit": "g",
@@ -76,7 +81,10 @@
             "tr": "",
             "auto": ""
           },
+          "tagline": null,
           "price": null,
+          "sale": null,
+          "group": null,
           "priceFrom": false,
           "amount": null,
           "unit": null,
@@ -91,7 +99,8 @@
               },
               "amount": 100,
               "unit": "g",
-              "price": 7
+              "price": 7,
+              "salePrice": null
             },
             {
               "label": {
@@ -103,7 +112,8 @@
               },
               "amount": 80,
               "unit": "g",
-              "price": 13
+              "price": 13,
+              "salePrice": null
             }
           ],
           "photo": "",
@@ -125,7 +135,10 @@
             "tr": "çeşitli",
             "auto": ""
           },
+          "tagline": null,
           "price": 8,
+          "sale": null,
+          "group": null,
           "priceFrom": false,
           "amount": 75,
           "unit": "g",
@@ -149,13 +162,43 @@
             "tr": "çeşitli",
             "auto": ""
           },
+          "tagline": null,
           "price": 8,
+          "sale": null,
+          "group": null,
           "priceFrom": false,
           "amount": 100,
           "unit": "g",
           "variants": [],
           "photo": "",
           "hidden": true
+        },
+        {
+          "id": "5c1e3ff6a1c4",
+          "name": {
+            "ru": "Тарелка №1",
+            "en": "Plate №1",
+            "ka": "ფირფიტა №1",
+            "tr": "Tabak №1",
+            "auto": ""
+          },
+          "desc": {
+            "ru": "Джерки куриные, кабаносси, арахис, чипсы",
+            "en": "Chicken jerky, kabanossi, peanuts, chips",
+            "ka": "ქათმის jerky, kabanossi, არაქისი, ჩიპი",
+            "tr": "Tavuk jerkileri, kabanossi, yerfıstığı, cips",
+            "auto": ""
+          },
+          "tagline": null,
+          "price": 30,
+          "sale": null,
+          "group": null,
+          "priceFrom": false,
+          "amount": 200,
+          "unit": "g",
+          "variants": [],
+          "photo": "",
+          "hidden": false
         }
       ]
     }
